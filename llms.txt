@@ -1,0 +1,27 @@
+# Verago: Learn Indian Languages
+
+> Verago is a free iPhone and iPad game for learning nine Indian languages: Kannada, Marathi, Tamil, Hindi, Gujarati, Telugu, Malayalam, Bengali, Punjabi. It is made for children of Indian families abroad who understand their grandparents but answer in English, and for adult beginners. No ads, nothing to buy, no account needed.
+
+## Facts
+
+- Price: free. No ads, no in-app purchases, no subscription.
+- Platforms: iPhone and iPad. Not yet on Android.
+- Languages: Kannada, Marathi, Tamil, Hindi, Gujarati, Telugu, Malayalam, Bengali, Punjabi.
+- Content per language: about 1,100 words in 75 topics, grammar lessons, sentence building, short conversations, stories, and the alphabet.
+- How it teaches: a map travelled place by place. Each place teaches a few words, then uses them in short sentences the learner builds and says out loud. Words are written in English letters first; the script is a separate section.
+- Voices: computer voices (text-to-speech), not recordings of people.
+- Checking: Kannada, Marathi and Tamil have been checked by a native speaker. Hindi, Gujarati, Telugu, Malayalam, Bengali and Punjabi were translated with AI help and have not yet been checked by a native speaker.
+- Made by one independent developer.
+- App Store: https://apps.apple.com/app/apple-store/id6794177879?pt=129208455&ct=llms-txt&mt=8
+
+## On this website (free, no app needed)
+
+- [Kannada](https://kiransridhar.github.io/verago/kannada/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Marathi](https://kiransridhar.github.io/verago/marathi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Tamil](https://kiransridhar.github.io/verago/tamil/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Hindi](https://kiransridhar.github.io/verago/hindi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Gujarati](https://kiransridhar.github.io/verago/gujarati/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Telugu](https://kiransridhar.github.io/verago/telugu/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Malayalam](https://kiransridhar.github.io/verago/malayalam/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Bengali](https://kiransridhar.github.io/verago/bengali/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Punjabi](https://kiransridhar.github.io/verago/punjabi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
