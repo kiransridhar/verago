@@ -49,14 +49,14 @@ h2 { font-size: 23px; margin: 32px 0 12px; }
 .langs .native { font-size: 28px; color: var(--maroon); font-weight: 700; }
 .langs small { color: var(--muted); }
 
-.topics { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.topics { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
 .topics a {
   display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--card);
   border: 1px solid var(--line); text-decoration: none; color: var(--text); height: 100%;
 }
 .topics a:hover { border-color: var(--maroon); }
 .topics .emo { font-size: 22px; width: 28px; text-align: center; flex: none; }
-.topics small { margin-left: auto; color: var(--muted); font-size: 13px; white-space: nowrap; }
+.topics small { margin-left: auto; color: var(--muted); font-size: 13px; text-align: right; }
 
 .tools { display: flex; justify-content: flex-end; margin: 8px 0; }
 .toggle-meanings {
@@ -107,7 +107,7 @@ footer a { color: var(--muted); }
 }
 
 /* Phrase pages, alphabet pages and the accuracy note (Nov 2026). */
-.topics.sections { margin: 16px 0 4px; }
+.topics.sections { margin: 16px 0 4px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 .topics.sections a { border-width: 2px; font-weight: 700; }
 .phrase { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin: 14px 0; }
 .phrase h2 { font-size: 18px; margin: 0 0 10px; color: #4A3628; }
@@ -217,6 +217,7 @@ footer a { color: var(--muted); }
    page is printed, only the card prints. */
 .phrase .when { margin: -4px 0 10px; font-size: 14px; color: var(--muted); }
 .wish-list { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.topics span > small { display: block; margin: 0; text-align: left; }
 .wish-list small { display: block; margin: 0; color: var(--maroon); font-size: 16px; white-space: normal; }
 .wish-card {
   background: #fff; color: #000; border: 2px dashed #777; border-radius: 4mm; outline: 3mm solid #fff; box-shadow: 0 2px 10px rgba(43,27,18,.12);
