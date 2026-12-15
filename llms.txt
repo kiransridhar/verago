@@ -16,12 +16,12 @@
 
 ## On this website (free, no app needed)
 
-- [Kannada](https://kiransridhar.github.io/verago/kannada/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Marathi](https://kiransridhar.github.io/verago/marathi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Tamil](https://kiransridhar.github.io/verago/tamil/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Hindi](https://kiransridhar.github.io/verago/hindi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Gujarati](https://kiransridhar.github.io/verago/gujarati/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Telugu](https://kiransridhar.github.io/verago/telugu/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Malayalam](https://kiransridhar.github.io/verago/malayalam/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Bengali](https://kiransridhar.github.io/verago/bengali/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
-- [Punjabi](https://kiransridhar.github.io/verago/punjabi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets.
+- [Kannada](https://kiransridhar.github.io/verago/kannada/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Kannada for kids](https://kiransridhar.github.io/verago/kannada/for-kids/): first words with pictures, sound and a listening game.
+- [Marathi](https://kiransridhar.github.io/verago/marathi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Marathi for kids](https://kiransridhar.github.io/verago/marathi/for-kids/): first words with pictures, sound and a listening game.
+- [Tamil](https://kiransridhar.github.io/verago/tamil/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Tamil for kids](https://kiransridhar.github.io/verago/tamil/for-kids/): first words with pictures, sound and a listening game.
+- [Hindi](https://kiransridhar.github.io/verago/hindi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Hindi for kids](https://kiransridhar.github.io/verago/hindi/for-kids/): first words with pictures, sound and a listening game.
+- [Gujarati](https://kiransridhar.github.io/verago/gujarati/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Gujarati for kids](https://kiransridhar.github.io/verago/gujarati/for-kids/): first words with pictures, sound and a listening game.
+- [Telugu](https://kiransridhar.github.io/verago/telugu/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Telugu for kids](https://kiransridhar.github.io/verago/telugu/for-kids/): first words with pictures, sound and a listening game.
+- [Malayalam](https://kiransridhar.github.io/verago/malayalam/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Malayalam for kids](https://kiransridhar.github.io/verago/malayalam/for-kids/): first words with pictures, sound and a listening game.
+- [Bengali](https://kiransridhar.github.io/verago/bengali/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Bengali for kids](https://kiransridhar.github.io/verago/bengali/for-kids/): first words with pictures, sound and a listening game.
+- [Punjabi](https://kiransridhar.github.io/verago/punjabi/): word lists by topic with audio, common phrases ("how to say ..."), the alphabet chart, and printable worksheets. [Punjabi for kids](https://kiransridhar.github.io/verago/punjabi/for-kids/): first words with pictures, sound and a listening game.
