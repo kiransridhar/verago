@@ -9,8 +9,6 @@
 - Languages: Kannada, Marathi, Tamil, Hindi, Gujarati, Telugu, Malayalam, Bengali, Punjabi.
 - Content per language: about 1,100 words in 75 topics, grammar lessons, sentence building, short conversations, stories, and the alphabet.
 - How it teaches: a map travelled place by place. Each place teaches a few words, then uses them in short sentences the learner builds and says out loud. Words are written in English letters first; the script is a separate section.
-- Voices: computer voices (text-to-speech), not recordings of people.
-- Checking: Kannada, Marathi and Tamil have been checked by a native speaker. Hindi, Gujarati, Telugu, Malayalam, Bengali and Punjabi were translated with AI help and have not yet been checked by a native speaker.
 - Made by one independent developer.
 - App Store: https://apps.apple.com/app/apple-store/id6794177879?pt=129208455&ct=llms-txt&mt=8
 
