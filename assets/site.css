@@ -111,6 +111,9 @@ footer a { color: var(--muted); }
 .topics.sections a { border-width: 2px; font-weight: 700; }
 .phrase { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin: 14px 0; }
 .phrase h2 { font-size: 18px; margin: 0 0 10px; color: #4A3628; }
+.copy-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.copy-btn { font: inherit; font-size: 14px; padding: 6px 12px; border: 1px solid var(--maroon); border-radius: 999px; background: #fff; color: var(--maroon); cursor: pointer; }
+.copy-btn:hover { background: #FBE9E1; }
 .said { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; }
 .said strong { display: block; font-size: 22px; }
 .said .script { display: block; color: var(--maroon); font-size: 19px; }

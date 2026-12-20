@@ -16,6 +16,22 @@
       return;
     }
     if (e.target.closest('.print-btn')) { window.print(); return; }
+    // "Copy" on the greeting pages: puts the greeting on the clipboard so it
+    // can be pasted into a message.
+    var copy = e.target.closest('.copy-btn');
+    if (copy) {
+      var text = copy.getAttribute('data-copy');
+      var label = copy.getAttribute('data-label') || copy.textContent;
+      copy.setAttribute('data-label', label);
+      var done = function (ok) {
+        copy.textContent = ok ? 'Copied ✓' : 'Press and hold the words to copy';
+        setTimeout(function () { copy.textContent = label; }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else { done(false); }
+      return;
+    }
     var toggle = e.target.closest('.toggle-meanings');
     if (toggle) {
       var on = document.body.classList.toggle('hide-meanings');
